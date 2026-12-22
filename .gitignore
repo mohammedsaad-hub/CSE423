@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.log
+.commandcode/
+First Program/OpenGL/
+.DS_Store
+Thumbs.db
+Security_Review_Report.pdf
+Security_Review_Report.html
+Tank_Battle_Arena_Member1_Viva_Guide.pdf
+Tank_Battle_Arena_Member1_Simple_Viva_Guide.pdf
